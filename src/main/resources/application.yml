@@ -1,0 +1,17 @@
+server:
+  port: 3033
+
+spring:
+  application:
+    name: testTCC
+  profiles:
+    active: dev
+
+---
+spring:
+  config:
+    activate:
+      on-profile: dev
+  data:
+    mongodb:
+      uri: ${MONGODB_URL:mongodb://localhost:27017/products}
